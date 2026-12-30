@@ -1,0 +1,23 @@
+config:
+  target: "https://scfc-grade-cal.vercel.app/"
+  phases:
+    - duration: 20
+      arrivalRate: 1 # 20 bots total (1 per second) so the Render backend isn't overwhelmed
+  payload:
+    path: "accounts.csv"
+    fields:
+      - "name"
+      - "email"
+      - "password"
+    skipHeader: true
+    order: sequence
+  engines:
+    playwright:
+      launchOptions:
+        headless: false
+        slowMo: 200 # lower than 800ms so 20 visible browsers stay manageable
+  processor: "./bot-flow.js"
+
+scenarios:
+  - engine: playwright
+    testFunction: "runFullStudentFlow"

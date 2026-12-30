@@ -1,0 +1,612 @@
+
+========== Dashboard ==========
+URL: https://ami-track.vercel.app/
+TEXT: AmiTrack
+
+◫
+Dashboard
+
+▦
+Semesters
+
+◈
+Course Baskets
+
+▤
+Marks
+
+★
+Grades
+
+↻
+Backlogs
+
+◉
+Profile
+
+☾ Dark Mode
+Dashboard
+
+Welcome to AmiTrack – Your Academic Tracker.
+
+Total Credits
+160
+Completed Credits
+22222222222
+Remaining Credits
+0
+Current CGPA
+10.00
+Year-wise CGPA
+Year 1 CGPA
+10.00
+Year 2 CGPA
+N/A
+Year 3 CGPA
+N/A
+Year 4 CGPA
+N/A
+BUTTONS: ["☰","☾ Dark Mode"]
+INPUTS: []
+API: 
+
+========== Semesters ==========
+URL: https://ami-track.vercel.app/
+TEXT: AmiTrack
+
+◫
+Dashboard
+
+▦
+Semesters
+
+◈
+Course Baskets
+
+▤
+Marks
+
+★
+Grades
+
+↻
+Backlogs
+
+◉
+Profile
+
+☾ Dark Mode
+My Semesters
+
+Plan your courses across regular and summer semesters.
+
+Semester 1
+
+0 Credits planned
+
+0 Credits completed
+
+SGPA: N/A
+
+Semester 2
+
+22222222222 Credits planned
+
+22222222222 Credits completed
+
+SGPA: 10.00
+
+Semester 3
+
+0 Credits planned
+
+0 Credits completed
+
+SGPA: N/A
+
+Semester 4
+
+0 Credits planned
+
+0 Credits completed
+
+SGPA: N/A
+
+Semester 5
+
+0 Credits planned
+
+0 Credits completed
+
+SGPA: N/A
+
+Semester 6
+
+0 Credits planned
+
+0 Credits completed
+
+SGPA: N/A
+
+Semester 7
+
+0 Credits planned
+
+0 Credits completed
+
+SGPA: N/A
+
+Semester 8
+
+0 Credits planned
+
+0 Credits completed
+
+SGPA: N/A
+
++ Add Summer Semester
+BUTTONS: ["☰","☾ Dark Mode","+ Add Summer Semester"]
+INPUTS: []
+API: 
+
+========== Course Baskets ==========
+URL: https://ami-track.vercel.app/
+TEXT: AmiTrack
+
+◫
+Dashboard
+
+▦
+Semesters
+
+◈
+Course Baskets
+
+▤
+Marks
+
+★
+Grades
+
+↻
+Backlogs
+
+◉
+Profile
+
+☾ Dark Mode
+Course Baskets
+
+View curriculum courses and track your credit requirements.
+
+School Core
+
+Minimum Required:
+59
+Credits
+
+School Core
+Minimum:
+44
+Completed:
+0
+Remaining:
+44
+Pending
+0%
+COURSE CODE	COURSE NAME	CREDITS	COMPLETION
+CSE1037	Programming in Python	3	Pending
+CSE1018	Object Oriented Programming with Java	4	Pending
+CSE1017	Programming in C and C++	4	Pending
+CSE2001	Data Structures and Algorithms	4	Pending
+MAT1014	Linear Algebra and Calculus using Matlab	4	Pending
+MAT1002	Differential Equations and Transform Techniques	3	Pending
+MAT1013	Statistics and Probability	3	Pending
+MAT1012	Numerical Techniques	3	Pending
+MGT1101	Digital Entrepreneurship	2	Pending
+BIT1002	Basic Human Nutrition	2	Pending
+ECE1008	Innovation Project Using Arduino	1	Pending
+ECE1009	Innovation Project Using Rasberry Pi	1	Pending
+CSE4001	B.Tech. Capstone Project	4	Pending
+CSE4002	B.Tech. Internship	6	Pending
+Electrical and Electronics
+Minimum:
+4
+Completed:
+0
+Remaining:
+4
+Pending
+0%
+COURSE CODE	COURSE NAME	CREDITS	COMPLETION
+ECE1002	Elements of Electronics Engineering	4	Pending
+ECE1001	Fundamentals of Electrical and Electronics Engineering	4	Pending
+Modern Physics
+Minimum:
+3
+Completed:
+0
+Remaining:
+3
+Pending
+0%
+COURSE CODE	COURSE NAME	CREDITS	COMPLETION
+PHY1001	Physics of Opto-electronic Devices	3	Pending
+PHY1002	Semiconductor Physics	3	Pending
+English
+Minimum:
+2
+Completed:
+0
+Remaining:
+2
+Pending
+0%
+COURSE CODE	COURSE NAME	CREDITS	COMPLETION
+ENG1001	Foundational English	1	Pending
+ENG1002	Communicative English	1	Pending
+ENG1003	Professional English	1	Pending
+Foreign Languages
+Minimum:
+1
+Completed:
+0
+Remaining:
+1
+Pending
+0%
+COURSE CODE	COURSE NAME	CREDITS	COMPLETION
+GER1002	Communicative German	1	Pending
+FRE1002	Communicative French	1	Pending
+SPA1001	Communicative Spanish	1	Pending
+Behavioural Science
+Minimum:
+2
+Completed:
+0
+Remaining:
+2
+Pending
+0%
+COURSE CODE	COURSE NAME	CREDITS	COMPLETION
+PSY1001	Understanding Self for Effectiveness	1	Pending
+PSY1002	Dynamics of Human Behaviour	1	Pending
+Soft Skills
+Minimum:
+3
+Completed:
+0
+Remaining:
+3
+Pending
+0%
+COURSE CODE	COURSE NAME	CREDITS	COMPLETION
+SSK2002	Being Corporate Ready	1	Pending
+SSK3001	Problem Solving through Aptitude	1	Pending
+CSE3050	Programming Skills for Employment	1	Pending
+Non-Credit Core
+Minimum:
+0
+Completed:
+0
+Remaining:
+0
+No Minimum Required
+COURSE CODE	COURSE NAME	CREDITS	COMPLETION
+CHE1001	Environmental Studies	0	Pending
+CEA1001	Co-/ Extra-curricular Activities	0	Pending
+Program Core
+
+Minimum Required:
+41
+Credits
+
+Program Core
+Minimum:
+41
+Completed:
+0
+Remaining:
+41
+Pending
+0%
+COURSE CODE	COURSE NAME	CREDITS	COMPLETION
+CSE1006	Software Engineering	3	Pending
+CSE2002	Web Technology	3	Pending
+CSE2045	Algorithmic Design and Analysis	4	Pending
+ECE2006	Computer Architecture and Organization	3	Pending
+CSE2046	Operating Systems with Linux Internals	3	Pending
+CSE2006	Communication Networks	3	Pending
+CSE2007	Relational Database Management System	3	Pending
+CSE2008	Cloud Computing	3	Pending
+CSE2009	Data Analytics and Visualization	3	Pending
+CSE1035	Fundamentals of Artificial Intelligence and Machine Learning	3	Pending
+CSE3003	Cryptography and Network Security	3	Pending
+MAT2002	Discrete Mathematics and Graph Theory	3	Pending
+CSE2015	Source Code Management	1	Pending
+CSE3011	Machine Learning Techniques	3	Pending
+Discipline Electives
+
+Minimum Required:
+42
+Credits
+
+Common Electives
+Minimum:
+9
+Completed:
+0
+Remaining:
+9
+
+BUTTONS: ["☰","☾ Dark Mode"]
+INPUTS: []
+API: 
+
+========== Marks ==========
+URL: https://ami-track.vercel.app/
+TEXT: AmiTrack
+
+◫
+Dashboard
+
+▦
+Semesters
+
+◈
+Course Baskets
+
+▤
+Marks
+
+★
+Grades
+
+↻
+Backlogs
+
+◉
+Profile
+
+☾ Dark Mode
+Marks
+
+View and manage your course-wise continuous assessment marks.
+
+Select Semester
+Semester 1
+Semester 2
+Semester 3
+Semester 4
+Semester 5
+Semester 6
+Semester 7
+Semester 8
+COURSE CODE	COURSE NAME	CA1 / 50	CA2 / 50	CA3 / 50	TOTAL / 150
+No courses added to this semester yet.
+BUTTONS: ["☰","☾ Dark Mode"]
+INPUTS: [{"tag":"SELECT","type":"select-one","name":"","value":"1","options":["Semester 1","Semester 2","Semester 3","Semester 4","Semester 5","Semester 6","Semester 7","Semester 8"]}]
+API: << GET /api/marks/1 => 200 {"marks":{}}
+
+
+========== Grades ==========
+URL: https://ami-track.vercel.app/
+TEXT: AmiTrack
+
+◫
+Dashboard
+
+▦
+Semesters
+
+◈
+Course Baskets
+
+▤
+Marks
+
+★
+Grades
+
+↻
+Backlogs
+
+◉
+Profile
+
+☾ Dark Mode
+My Academic Grades
+
+View your grades across all semesters.
+
+1
+
+Graded Courses
+
+All Semesters
+Semester 1
+Semester 2
+Semester 3
+Semester 4
+Semester 5
+Semester 6
+Semester 7
+Semester 8
+COURSE CODE	COURSE NAME	SEMESTER	CREDITS	GRADE	GRADE POINTS
+ENJOY	Enjoy	Semester 2	22222222222	S	10
+BUTTONS: ["☰","☾ Dark Mode"]
+INPUTS: [{"tag":"INPUT","placeholder":"Search course name or code...","type":"text","name":"","value":""},{"tag":"SELECT","type":"select-one","name":"","value":"All","options":["All Semesters","Semester 1","Semester 2","Semester 3","Semester 4","Semester 5","Semester 6","Semester 7","Semester 8"]}]
+API: 
+
+========== Backlogs ==========
+URL: https://ami-track.vercel.app/
+TEXT: AmiTrack
+
+◫
+Dashboard
+
+▦
+Semesters
+
+◈
+Course Baskets
+
+▤
+Marks
+
+★
+Grades
+
+↻
+Backlogs
+
+◉
+Profile
+
+☾ Dark Mode
+Backlogs
+
+Track your failed courses and retake progress.
+
+0
+
+Active Backlogs
+
+0
+
+Cleared Backlogs
+
+No backlogs. Great work!
+BUTTONS: ["☰","☾ Dark Mode"]
+INPUTS: []
+API: 
+
+========== Profile ==========
+URL: https://ami-track.vercel.app/
+TEXT: AmiTrack
+
+◫
+Dashboard
+
+▦
+Semesters
+
+◈
+Course Baskets
+
+▤
+Marks
+
+★
+Grades
+
+↻
+Backlogs
+
+◉
+Profile
+
+☾ Dark Mode
+My Profile
+
+Manage your personal and academic information.
+
+Edit Profile
+V
+📷
+Vj
+
+vijay.peddenti434@gmail.com
+
+B.Tech
+Artificial Intelligence & Machine Learning
+Student Profile
+STUDENT ID
+Not added
+ADMISSION YEAR
+Not added
+PROGRAMME
+B.Tech
+Profile Completion
+40% Complete
+Personal & Academic Information
+Full Name
+Vj
+Student ID
+Not added
+Email Address
+vijay.peddenti434@gmail.com
+Phone Number
+Not added
+Programme
+B.Tech
+Branch
+Artificial Intelligence & Machine Learning
+Admission Year
+Not added
+Email Address
+
+Change your registered email address.
+
+Change Email
+Account
+
+Sign out of your AmiTrack account.
+
+Logout
+BUTTONS: ["☰","☾ Dark Mode","Edit Profile","Change Email","Logout"]
+INPUTS: [{"tag":"INPUT","placeholder":"","type":"file","name":"","value":""}]
+API: 
+
+========== Semester 1 detail ==========
+URL: https://ami-track.vercel.app/
+TEXT: AmiTrack
+
+◫
+Dashboard
+
+▦
+Semesters
+
+◈
+Course Baskets
+
+▤
+Marks
+
+★
+Grades
+
+↻
+Backlogs
+
+◉
+Profile
+
+☾ Dark Mode
+← Back to Semesters
+Semester 1
+
+Plan and manage your courses for this semester.
+
+Add Courses
++ Add Course+ Add Open Elective
+My Courses
+
+No courses added yet.
+
+Total Planned Credits: 0
+
+Semester SGPA
+
+N/A
+BUTTONS: ["☰","☾ Dark Mode","← Back to Semesters","+ Add Course","+ Add Open Elective"]
+INPUTS: [{"tag":"INPUT","placeholder":"Search by course name or course code...","type":"text","name":"","value":""}]
+SELECT SUGGESTION BUTTONS: ["☰","☾ Dark Mode","← Back to Semesters","+ Add Course","+ Add Open Elective"]
+ADD API: >> PUT /api/academic/semesters/1 BODY={"courses":[{"code":"CSE1037","title":"Programming in Python","credits":3,"basket":"School Core","completed":false,"grade":""}]}
+<< PUT /api/academic/semesters/1 => 200 {"message":"Semester courses and related marks saved successfully"}
+
+REMOVE API: >> PUT /api/academic/semesters/1 BODY={"courses":[]}
+<< PUT /api/academic/semesters/1 => 200 {"message":"Semester courses and related marks saved successfully"}
+
+REMOVE CONFIRM BUTTONS: ["☰","☾ Dark Mode","← Back to Semesters","+ Add Course","+ Add Open Elective"]

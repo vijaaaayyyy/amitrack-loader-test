@@ -1,0 +1,26 @@
+# Quick 1-bot x 2-try smoke test of the proxy path before launching 10x10.
+config:
+  target: "https://ami-track.vercel.app"
+  phases:
+    - duration: 1
+      arrivalRate: 1
+  engines:
+    playwright:
+      headless: false
+      defaultNavigationTimeout: 60
+      defaultTimeout: 20
+      launchOptions:
+        headless: false
+        slowMo: 0
+        proxy:
+          server: "http://127.0.0.1:8899"
+          bypass: "127.0.0.1,localhost"
+        args:
+          - "--disable-dev-shm-usage"
+          - "--disable-webrtc"
+          - "--force-webrtc-ip-handling-policy=disable_non_proxied_udp"
+  processor: "./bot-flow-amitrack-verify.js"
+
+scenarios:
+  - engine: playwright
+    testFunction: "runAmiTrackVerifyLoop"

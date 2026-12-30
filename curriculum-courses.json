@@ -1,0 +1,1289 @@
+[
+  {
+    "code": "CSE1037",
+    "title": "Programming in Python",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Common Electives",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE1018",
+    "title": "Object Oriented Programming with Java",
+    "credits": 4,
+    "lecture": "2",
+    "practical": "4",
+    "basket": "Common Electives",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE1017",
+    "title": "Programming in C and C++",
+    "credits": 4,
+    "lecture": "2",
+    "practical": "4",
+    "basket": "Common Electives",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE2001",
+    "title": "Data Structures and Algorithms",
+    "credits": 4,
+    "lecture": "3",
+    "practical": "2",
+    "basket": "Common Electives",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "MAT1014",
+    "title": "Linear Algebra and Calculus using Matlab",
+    "credits": 4,
+    "lecture": "3",
+    "practical": "2",
+    "basket": "Common Electives",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "MAT1002",
+    "title": "Differential Equations and Transform Techniques",
+    "credits": 3,
+    "lecture": "3",
+    "practical": "0",
+    "basket": "Common Electives",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "MAT1013",
+    "title": "Statistics and Probability",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Common Electives",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "MAT1012",
+    "title": "Numerical Techniques",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Common Electives",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "MGT1101",
+    "title": "Digital Entrepreneurship",
+    "credits": 2,
+    "lecture": "2",
+    "practical": "0",
+    "basket": "Common Electives",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "BIT1002",
+    "title": "Basic Human Nutrition",
+    "credits": 2,
+    "lecture": "2",
+    "practical": "0",
+    "basket": "Common Electives",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "ECE1008",
+    "title": "Innovation Project Using Arduino",
+    "credits": 1,
+    "lecture": "0",
+    "practical": "2",
+    "basket": "Common Electives",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "ECE1009",
+    "title": "Innovation Project Using Rasberry Pi",
+    "credits": 1,
+    "lecture": "0",
+    "practical": "2",
+    "basket": "Common Electives",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE4001",
+    "title": "B.Tech. Capstone Project",
+    "credits": 4,
+    "lecture": "-",
+    "practical": "-",
+    "basket": "Common Electives",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE4002",
+    "title": "B.Tech. Internship",
+    "credits": 6,
+    "lecture": "-",
+    "practical": "-",
+    "basket": "Common Electives",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "ECE1002",
+    "title": "Elements of Electronics Engineering",
+    "credits": 4,
+    "lecture": "3",
+    "practical": "2",
+    "basket": "Common Electives",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "ECE1001",
+    "title": "Fundamentals of Electrical and Electronics Engineering",
+    "credits": 4,
+    "lecture": "3",
+    "practical": "2",
+    "basket": "Common Electives",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "PHY1001",
+    "title": "Physics of Opto-electronic Devices",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Common Electives",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "PHY1002",
+    "title": "Semiconductor Physics",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Common Electives",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "ENG1001",
+    "title": "Foundational English",
+    "credits": 1,
+    "lecture": "0",
+    "practical": "2",
+    "basket": "Common Electives",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "ENG1002",
+    "title": "Communicative English",
+    "credits": 1,
+    "lecture": "0",
+    "practical": "2",
+    "basket": "Common Electives",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "ENG1003",
+    "title": "Professional English",
+    "credits": 1,
+    "lecture": "0",
+    "practical": "2",
+    "basket": "Common Electives",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "GER1002",
+    "title": "Communicative German",
+    "credits": 1,
+    "lecture": "0",
+    "practical": "2",
+    "basket": "Foreign Languages",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "FRE1002",
+    "title": "Communicative French",
+    "credits": 1,
+    "lecture": "0",
+    "practical": "2",
+    "basket": "Foreign Languages",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "SPA1001",
+    "title": "Communicative Spanish",
+    "credits": 1,
+    "lecture": "0",
+    "practical": "2",
+    "basket": "Foreign Languages",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "PSY1001",
+    "title": "Understanding Self for Effectiveness",
+    "credits": 1,
+    "lecture": "0",
+    "practical": "2",
+    "basket": "Foreign Languages",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "PSY1002",
+    "title": "Dynamics of Human Behaviour",
+    "credits": 1,
+    "lecture": "0",
+    "practical": "2",
+    "basket": "Foreign Languages",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "SSK2002",
+    "title": "Being Corporate Ready",
+    "credits": 1,
+    "lecture": "0",
+    "practical": "2",
+    "basket": "Foreign Languages",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "SSK3001",
+    "title": "Problem Solving through Aptitude",
+    "credits": 1,
+    "lecture": "0",
+    "practical": "2",
+    "basket": "Foreign Languages",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE3050",
+    "title": "Programming Skills for Employment",
+    "credits": 1,
+    "lecture": "0",
+    "practical": "2",
+    "basket": "Foreign Languages",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CHE1001",
+    "title": "Environmental Studies",
+    "credits": 0,
+    "lecture": "2",
+    "practical": "0",
+    "basket": "Foreign Languages",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CEA1001",
+    "title": "Co-/ Extra-curricular Activities",
+    "credits": 0,
+    "lecture": "-",
+    "practical": "-",
+    "basket": "Foreign Languages",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE1006",
+    "title": "Software Engineering",
+    "credits": 3,
+    "lecture": "3",
+    "practical": "0",
+    "basket": "Foreign Languages",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE2002",
+    "title": "Web Technology",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Foreign Languages",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE2045",
+    "title": "Algorithmic Design and Analysis",
+    "credits": 4,
+    "lecture": "3",
+    "practical": "2",
+    "basket": "Foreign Languages",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "ECE2006",
+    "title": "Computer Architecture and Organization",
+    "credits": 3,
+    "lecture": "3",
+    "practical": "0",
+    "basket": "Foreign Languages",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE2046",
+    "title": "Operating Systems with Linux Internals",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Foreign Languages",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE2006",
+    "title": "Communication Networks",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Foreign Languages",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE2007",
+    "title": "Relational Database Management System",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Electrical and Electronics",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE2008",
+    "title": "Cloud Computing",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Electrical and Electronics",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE2009",
+    "title": "Data Analytics and Visualization",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Electrical and Electronics",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE1035",
+    "title": "Fundamentals of Artificial Intelligence and Machine Learning",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Electrical and Electronics",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE3003",
+    "title": "Cryptography and Network Security",
+    "credits": 3,
+    "lecture": "3",
+    "practical": "0",
+    "basket": "Electrical and Electronics",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "MAT2002",
+    "title": "Discrete Mathematics and Graph Theory",
+    "credits": 3,
+    "lecture": "3",
+    "practical": "0",
+    "basket": "Electrical and Electronics",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE2015",
+    "title": "Source Code Management",
+    "credits": 1,
+    "lecture": "0",
+    "practical": "2",
+    "basket": "Electrical and Electronics",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE3011",
+    "title": "Machine Learning Techniques",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Electrical and Electronics",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE1007",
+    "title": "Programming in C# and .NET Framework",
+    "credits": 2,
+    "lecture": "0",
+    "practical": "4",
+    "basket": "Electrical and Electronics",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE1009",
+    "title": "Linux Internals",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Electrical and Electronics",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE2044",
+    "title": "Computer Graphics with OpenGL",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Electrical and Electronics",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE3016",
+    "title": "Object Oriented Modelling and Design using UML",
+    "credits": 3,
+    "lecture": "3",
+    "practical": "0",
+    "basket": "Electrical and Electronics",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE2011",
+    "title": "Advanced Java",
+    "credits": 2,
+    "lecture": "0",
+    "practical": "4",
+    "basket": "Electrical and Electronics",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE2012",
+    "title": "Advanced Database Management System",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Electrical and Electronics",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE2013",
+    "title": "Mobile Adhoc Networks",
+    "credits": 3,
+    "lecture": "3",
+    "practical": "0",
+    "basket": "Electrical and Electronics",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE2014",
+    "title": "Compiler Design",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Electrical and Electronics",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE2016",
+    "title": "Software Quality Assurance",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Electrical and Electronics",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE2017",
+    "title": "UI/UX",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Electrical and Electronics",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE2018",
+    "title": "Service-oriented Architecture",
+    "credits": 3,
+    "lecture": "3",
+    "practical": "0",
+    "basket": "Electrical and Electronics",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE2019",
+    "title": "Wearable Computing",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Electrical and Electronics",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE2020",
+    "title": "IT Infrastructure Management",
+    "credits": 3,
+    "lecture": "3",
+    "practical": "0",
+    "basket": "Electrical and Electronics",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE2021",
+    "title": "Data Mining and Data Warehousing",
+    "credits": 3,
+    "lecture": "3",
+    "practical": "0",
+    "basket": "Electrical and Electronics",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE3005",
+    "title": "Wireless Sensor Network",
+    "credits": 3,
+    "lecture": "3",
+    "practical": "0",
+    "basket": "Electrical and Electronics",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE3006",
+    "title": "Quantum Computing",
+    "credits": 2,
+    "lecture": "2",
+    "practical": "0",
+    "basket": "Electrical and Electronics",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE3007",
+    "title": "AR/ VR/ XR",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Electrical and Electronics",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE3008",
+    "title": "Human computer Interaction",
+    "credits": 3,
+    "lecture": "3",
+    "practical": "0",
+    "basket": "Electrical and Electronics",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE3009",
+    "title": "Digital Imaging",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Electrical and Electronics",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE2010",
+    "title": "Mobile Application Development",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Electrical and Electronics",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE3004",
+    "title": "Parallel and Distributed Computing",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Electrical and Electronics",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE3001",
+    "title": "Theory of Computation",
+    "credits": 3,
+    "lecture": "3",
+    "practical": "0",
+    "basket": "Electrical and Electronics",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "MAT2001",
+    "title": "Advanced Statistics",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Electrical and Electronics",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE3010",
+    "title": "AI & ML Applications",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Electrical and Electronics",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE3015",
+    "title": "Natural Language Processing",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Electrical and Electronics",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE3013",
+    "title": "Deep Neural Networks",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Electrical and Electronics",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE3012",
+    "title": "Optimization Techniques in Machine Learning",
+    "credits": 3,
+    "lecture": "3",
+    "practical": "0",
+    "basket": "Electrical and Electronics",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE3014",
+    "title": "Reinforcement Learning Techniques",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Electrical and Electronics",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE4005",
+    "title": "Industrial Applications of AI & ML",
+    "credits": 3,
+    "lecture": "3",
+    "practical": "0",
+    "basket": "Electrical and Electronics",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE3022",
+    "title": "Intrusion Detection and Prevention System",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Electrical and Electronics",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE3021",
+    "title": "Ethical Hacking",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Electrical and Electronics",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE3025",
+    "title": "Networking and System Administration",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Electrical and Electronics",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE3020",
+    "title": "Social Media Privacy and Security",
+    "credits": 3,
+    "lecture": "3",
+    "practical": "0",
+    "basket": "Electrical and Electronics",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE3023",
+    "title": "Fundamentals of Cloud Security",
+    "credits": 3,
+    "lecture": "3",
+    "practical": "0",
+    "basket": "Electrical and Electronics",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE3024",
+    "title": "Penetration Testing and Incident Response",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Cyber Security",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE3026",
+    "title": "Blockchain and Distributed Ledger Technology",
+    "credits": 3,
+    "lecture": "3",
+    "practical": "0",
+    "basket": "Cyber Security",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE4009",
+    "title": "Industrial Applications of Cyber Security",
+    "credits": 3,
+    "lecture": "3",
+    "practical": "0",
+    "basket": "Cyber Security",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE1008",
+    "title": "Statistical Foundations of Data Analytics",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Cyber Security",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE1012",
+    "title": "R Programming for Data Analytics",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Cyber Security",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE1013",
+    "title": "Exploratory Data Analysis",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Cyber Security",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE2024",
+    "title": "Web Data Analytics",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Cyber Security",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE2025",
+    "title": "Predictive Analytics",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Cyber Security",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE2026",
+    "title": "Social Media Analytics",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Cyber Security",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE2027",
+    "title": "Healthcare Analytics",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Cyber Security",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE2028",
+    "title": "Big Data Analytics",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Cyber Security",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE2029",
+    "title": "Business Analytics Fundamentals",
+    "credits": 3,
+    "lecture": "3",
+    "practical": "0",
+    "basket": "Cyber Security",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE4010",
+    "title": "Industrial Applications of Data Analytics",
+    "credits": 3,
+    "lecture": "3",
+    "practical": "0",
+    "basket": "Cyber Security",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "ECE2004",
+    "title": "Sensor Technology, Embedded Systems and User Interface",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Cyber Security",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "ECE2002",
+    "title": "IoT Platforms and Application Development",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Cyber Security",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE2031",
+    "title": "Wireless Communication in IoT",
+    "credits": 3,
+    "lecture": "3",
+    "practical": "0",
+    "basket": "Cyber Security",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "ECE2001",
+    "title": "IoT Architecture and Protocols",
+    "credits": 3,
+    "lecture": "3",
+    "practical": "0",
+    "basket": "Cyber Security",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE2032",
+    "title": "Mobile Application for IoT",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Cyber Security",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE2033",
+    "title": "Cloud Computing for IoT",
+    "credits": 3,
+    "lecture": "3",
+    "practical": "0",
+    "basket": "Cyber Security",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE2030",
+    "title": "Big Data Analytics for IoT",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Cyber Security",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "ECE2003",
+    "title": "Industrial Internet of Things",
+    "credits": 3,
+    "lecture": "3",
+    "practical": "0",
+    "basket": "Cyber Security",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "ECE2005",
+    "title": "Internet of Medical Things",
+    "credits": 3,
+    "lecture": "3",
+    "practical": "0",
+    "basket": "Cyber Security",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE2037",
+    "title": "Database and Network Management",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Cyber Security",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE2036",
+    "title": "Cloud Services and APIs",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Cyber Security",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE2034",
+    "title": "Design and Operation of Data Center",
+    "credits": 3,
+    "lecture": "3",
+    "practical": "0",
+    "basket": "Cyber Security",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE2076",
+    "title": "System Provisioning and Monitoring",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Cyber Security",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE2038",
+    "title": "Cloud Computing Platforms",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Cyber Security",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE3028",
+    "title": "Edge Computing Paradigms",
+    "credits": 3,
+    "lecture": "3",
+    "practical": "0",
+    "basket": "Cyber Security",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE2039",
+    "title": "Middleware Technologies",
+    "credits": 3,
+    "lecture": "3",
+    "practical": "0",
+    "basket": "Cyber Security",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE4003",
+    "title": "Industrial Applications of Cloud Computing",
+    "credits": 3,
+    "lecture": "3",
+    "practical": "0",
+    "basket": "Cyber Security",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "ECE5002",
+    "title": "Principles of Robotics and RoS",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Cyber Security",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "ECE2037",
+    "title": "Drone Technology",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Cyber Security",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE5096",
+    "title": "Robotic Process Automation",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Cyber Security",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE5099",
+    "title": "Robot Motion Planning",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Cyber Security",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "ECE5005",
+    "title": "Robot Kinematics",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Cyber Security",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "ECE3023",
+    "title": "Mechatronic System Design",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Cyber Security",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE5098",
+    "title": "Computer Vision",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Cyber Security",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "ECE3026",
+    "title": "Building Robots",
+    "credits": 3,
+    "lecture": "0",
+    "practical": "6",
+    "basket": "Cyber Security",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE3031",
+    "title": "Autonomous Mobile Robots",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Cyber Security",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE3032",
+    "title": "Human-robot Interaction",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Cyber Security",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE3033",
+    "title": "Microrobotics",
+    "credits": 3,
+    "lecture": "3",
+    "practical": "0",
+    "basket": "Cyber Security",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE4004",
+    "title": "Industrial Applications of Robotics",
+    "credits": 3,
+    "lecture": "3",
+    "practical": "0",
+    "basket": "Cyber Security",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE3019",
+    "title": "Big Data Security and Privacy",
+    "credits": 3,
+    "lecture": "3",
+    "practical": "0",
+    "basket": "Cyber Security",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE1011",
+    "title": "Information Visualization",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Cyber Security",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE2080",
+    "title": "Data Engineering Pipelines",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Cyber Security",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE3034",
+    "title": "Data Ingestion Techniques",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Big Data",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE4011",
+    "title": "Industrial Applications of BigData",
+    "credits": 3,
+    "lecture": "3",
+    "practical": "0",
+    "basket": "Big Data",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE2022",
+    "title": "Front End Engineering",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Big Data",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE2023",
+    "title": "Backend Engineering",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Big Data",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE2041",
+    "title": "NoSQL Data Bases and Retrieval Augmented Generation",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Big Data",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE3017",
+    "title": "Java, Springboot and Microservices",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Big Data",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE3018",
+    "title": "MEAN/ MERN Stack",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Big Data",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE4008",
+    "title": "Industrial Applications of Full Stack Development",
+    "credits": 3,
+    "lecture": "3",
+    "practical": "0",
+    "basket": "Big Data",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE4012",
+    "title": "Cross Plateform Mobile App Development",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Big Data",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE4013",
+    "title": "Full Stack AI",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Big Data",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE2035",
+    "title": "DevOps",
+    "credits": 3,
+    "lecture": "3",
+    "practical": "0",
+    "basket": "Big Data",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE2042",
+    "title": "Development Automation",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Big Data",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE2043",
+    "title": "Advanced Linux and Shell Scripting",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Big Data",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE2040",
+    "title": "Continuous Integration and Continuous Deployment",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Big Data",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE2048",
+    "title": "Microservices and Service Oriented Architecture",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Big Data",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE2077",
+    "title": "Infrastructure Provisioning",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Big Data",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE2078",
+    "title": "Build and Release Management",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Big Data",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE2079",
+    "title": "Containerization and Orchestration",
+    "credits": 3,
+    "lecture": "2",
+    "practical": "2",
+    "basket": "Big Data",
+    "pdf_duplicates": []
+  },
+  {
+    "code": "CSE4007",
+    "title": "Industrial Applications of DevOPs",
+    "credits": 3,
+    "lecture": "3",
+    "practical": "0",
+    "basket": "Big Data",
+    "pdf_duplicates": []
+  }
+]

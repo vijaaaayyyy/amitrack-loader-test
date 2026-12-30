@@ -1,0 +1,34 @@
+# AmiTrack >=100 email-verification attempts over 10 rotating Webshare IPs.
+# Requires rotating-proxy.js running on 127.0.0.1:8899 with proxies.txt filled in.
+# 10 bots x 10 tries = 100 attempts; /rotate is called after each attempt to force a fresh IP.
+# Shuffled @gmail.com data (AmiTrack requires Gmail); no accounts.csv, no login.
+config:
+  target: "https://ami-track.vercel.app"
+  phases:
+    - duration: 10
+      arrivalRate: 1 # 10 bots total (1 per second)
+  engines:
+    playwright:
+      headless: false
+      defaultNavigationTimeout: 60
+      defaultTimeout: 20
+      launchOptions:
+        headless: false
+        slowMo: 0
+        proxy:
+          server: "http://127.0.0.1:8899"
+          bypass: "127.0.0.1,localhost"
+        args:
+          - "--enable-precise-memory-info"
+          - "--disable-dev-shm-usage"
+          - "--disable-background-timer-throttling"
+          - "--disable-renderer-backgrounding"
+          - "--disable-backgrounding-occluded-windows"
+          - "--disable-features=CalculateNativeWinOcclusion"
+          - "--force-webrtc-ip-handling-policy=disable_non_proxied_udp"
+          - "--disable-webrtc"
+  processor: "./bot-flow-amitrack-verify.js"
+
+scenarios:
+  - engine: playwright
+    testFunction: "runAmiTrackVerifyLoop"

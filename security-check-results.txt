@@ -1,0 +1,50 @@
+AMITRACK AUTHORIZED SECURITY CHECKS — 30/12/2026, 9:08:10 pm
+Scope: single authorized student account on live site; staging / two dummy accounts not available.
+All tokens and personal values redacted. No other users' data accessed.
+
+[AUTH] login=200; keys=access_token,message,refresh_token,user
+[JWT] claims=fresh,iat,jti,type,sub,nbf,csrf,exp,role lifetime=15min (values redacted)
+
+01. IDOR / ACADEMIC DATA ACCESS
+  unauthenticated GET /api/academic/semesters -> 401 (expected 401)
+  own GET /api/academic/semesters -> 200; keys=courses_by_semester,summer_semesters
+  own-token GET /api/academic/semesters/99 (nonexistent object) -> 405 msg=""
+  own-token GET /api/marks/99 (nonexistent object) -> 400 msg="Invalid semester"
+  VERDICT: PARTIAL — own-account/unauthenticated boundaries enforced; cross-account IDOR UNVERIFIED (needs 2 dummy accounts in staging).
+
+02. PRIVILEGE ESCALATION
+  GET /api/auth/me -> 200; user keys=admission_year,branch,created_at,email,full_name,id,is_active,phone,photo_url,programme,role,student_id; role=student
+  student-token GET /api/admin/students (admin endpoint from frontend bundle) -> 403 msg="Administrator access required"
+  VERDICT: PARTIAL — admin listing denied for student role; full admin-operation inventory UNVERIFIED (needs developer list).
+
+03. MASS ASSIGNMENT
+  PUT /api/auth/profile with extra role/is_active/isAdmin -> 200 msg="Profile updated successfully!"
+  after: role=student (was student), is_active=1 (was 1), full_name_unchanged=true
+  VERDICT: NO privilege/state change observed on own account; registration schema UNVERIFIED (register currently returns 500/429).
+
+04. JWT VALIDATION AND SIGNING
+  no header -> 401; malformed token -> 422; alg=none forged token -> 403
+  prior observed: naturally expired token -> 401 {"msg":"Token has expired"} (from earlier session).
+  VERDICT: invalid/unsigned tokens rejected; signing algorithm, issuer/audience and key strength UNVERIFIED (developer review).
+
+05. ACCOUNT TAKEOVER / RECOVERY
+  POST /api/auth/forgot-password registered-control -> 200 msg="If an active account exists for that email, a password reset link has been sent."
+  POST /api/auth/forgot-password unregistered-control -> 200 msg="If an active account exists for that email, a password reset link has been sent."
+  VERDICT: enumeration comparison recorded; reset-link expiry / single-use and email-change identity check UNVERIFIED (no mailbox access).
+
+06. CROSS-SITE SCRIPTING (SAFE RENDERING)
+  own Semester 1 harmless special-character title -> write=200; escaped=true injected_b_elements=0 rendered_as_text=true
+  cleanup courses=200 marks=200
+  VERDICT: rendered safely as text (no HTML injection)
+
+CHECKLIST EXTRAS
+  Unnecessary data returned by APIs: me.user keys=admission_year,branch,created_at,email,full_name,id,is_active,phone,photo_url,programme,role,student_id; no password hash or tokens in user object=true
+  Auth/recovery rate limiting: previously observed 429 "Too many suspicious requests" on login and 429 "Too many different email addresses used from this IP. This IP is temporarily blocked for one hour" on registration (per-IP).
+  Frontend bundle secret-pattern scan: hits=none (initial 'sk-' hit was a false positive from CSS 'marker-start'; developer review still recommended).
+
+UNVERIFIED (require staging / two dummy accounts / developer assistance):
+  - Cross-account IDOR on real academic records
+  - Full administrator-only API operation inventory
+  - Registration schema mass assignment (registration currently failing 500/429)
+  - JWT signing algorithm / issuer / audience / key strength
+  - Reset token expiry, single-use behavior, email-change identity verification

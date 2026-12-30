@@ -1,0 +1,28 @@
+config:
+  target: "https://ami-track.vercel.app"
+  phases:
+    - duration: 10
+      arrivalRate: 1 # 10 bots total (1 per second)
+  # No payload / accounts.csv — bot-flow-amitrack-verify.js generates shuffled @gmail.com data
+  engines:
+    playwright:
+      headless: false
+      defaultNavigationTimeout: 60
+      defaultTimeout: 20
+      launchOptions:
+        headless: false
+        slowMo: 0
+        args:
+          - "--enable-precise-memory-info"
+          - "--disable-dev-shm-usage"
+          - "--disable-background-timer-throttling"
+          - "--disable-renderer-backgrounding"
+          - "--disable-backgrounding-occluded-windows"
+          - "--disable-features=CalculateNativeWinOcclusion"
+          - "--force-webrtc-ip-handling-policy=disable_non_proxied_udp"
+          - "--disable-webrtc"
+  processor: "./bot-flow-amitrack-verify.js"
+
+scenarios:
+  - engine: playwright
+    testFunction: "runAmiTrackVerifyLoop"
